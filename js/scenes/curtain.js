@@ -12,7 +12,7 @@
   var LAND = '(orientation: landscape) and (max-height: 500px)';
 
   function U() { return BDAY.util; }
-  /* lines read as one announcement: a full stop between them, unless a line already ends a sentence ("Happy birthday, Anggie.") */
+  /* lines read as one announcement: a full stop between them, unless a line already ends a sentence ("Happy birthday, Baabyy.") */
   function spoken(parts) {
     return parts.map(function (s) { return String(s || '').trim(); }).filter(Boolean).map(function (s, i, all) {
       return i < all.length - 1 && !/[.!?\u2026:;]["'\u2019\u201D)]*$/.test(s) ? s + '.' : s;
