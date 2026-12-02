@@ -34,7 +34,7 @@ Technology Used: HTML5 CSS3 JavaScript (no jQuery, no Bootstrap, nothing to inst
 
 You can find the legacy codes on https://github.com/Shizu-ka/Birthday-Website/tree/legacy
 
-The V.2 codes (jQuery + Bootstrap) are still here: https://github.com/Shizu-ka/Birthday-Website/tree/3c757f5
+The V.2 codes (jQuery + Bootstrap) are still here: https://github.com/Shizu-ka/Birthday-Website/tree/v2
 
 ## Future Plan
 - ~~idk maybe make the website responsive or just block usage on mobile.~~ Done in V.3 🎉
