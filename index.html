@@ -1,501 +1,102 @@
-<!DOCTYPE html>
-<!--[if lt IE 7]> <html class="ie lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>    <html class="ie lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>    <html class="ie lt-ie9"> <![endif]-->
-<!--[if gt IE 8]> <html> <![endif]-->
-<!--[if !IE]><!--><html lang="en"><!-- <![endif]-->
+<!doctype html>
+<html lang="en" data-audio="off">
 <head>
-	<title>Happy Birthday</title>
-	<meta charset="UTF-8" />
-	<meta name="description" content="Happy Birthday Anggie">
-	<meta name="robots" content="index, follow" />
-  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
-	<link rel="author" href="alex" /> 
-    <meta name="keywords" content="Birthday, Happy">
-
-    <!-- Strat of Facebook Meta -->
-    <meta property="og:type" content="E-Greeting" />
-    <meta property="og:image" content="favicon.ico" />
-    <meta property="og:description" content="Wish you a very Happy Birthday">
-    <!-- End of Facebook Meta Tags -->
-
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta name="apple-mobile-web-app-status-bar-style" content="black">
-	<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE" />
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
-	<link rel="stylesheet" type="text/css" href="css/stylesheet.css">
-	<link rel="stylesheet" type="text/css" href="css/loading.css">
-	<link href='http://fonts.googleapis.com/css?family=Signika' rel='stylesheet' type='text/css'>
-	<!-- <link href='http://fonts.googleapis.com/css?family=Nunito' rel='stylesheet' type='text/css'> -->
-	<link rel="stylesheet/less" href="cake.less"> 
-	<style type="text/css" id="less:birthday-cake">
-    
-    /* ============================================== POSITION
-*/
-.cake {
-  position: absolute;
-  display: none;
-  left: 50%;
-  margin-left: -150px;
-  width: 300px;
-  height: 300px;
-}
-/* ============================================== BASE
-*/
-.cake:after {
-  background: #ffffff;
-  border-radius: 300px;
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 300px;
-  height: 6px;
-}
-/* ============================================== Candle
-*/
-.velas {
-  background: #ffffff;
-  border-radius: 100%;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  margin-left: -7.5px;
-  margin-top: -25px;
-  width: 15px;
-  height: 50px;
-}
-.velas:after,
-.velas:before {
-  background: rgba(255, 0, 0, 0.4);
-  content: "";
-  position: absolute;
-  width: 100%;
-  height: 6.66666667px;
-}
-.velas:after {
-  top: 25%;
-  left: 0;
-}
-.velas:before {
-  top: 45%;
-  left: 0;
-}
-/* ============================================== Fire
-*/
-.fuego {
-  display: none;
-  border-radius: 100%;
-  box-shadow: 0 0 40px 10px rgba(248, 233, 209, 0.2);
-  position: absolute;
-  top: -12px;
-  left: 50%;
-  margin-left: -10px;
-  width: 20px;
-  height: 37.5px;
-}
-.fuego:nth-child(1) {
-  -webkit-animation: fuego 2s infinite;
-  -moz-animation: fuego 2s infinite;
-  -o-animation: fuego 2s infinite;
-  -ms-animation: fuego 2s infinite;
-  animation: fuego 2s infinite;
-}
-.fuego:nth-child(2) {
-  -webkit-animation: fuego 1.5s infinite;
-  -moz-animation: fuego 1.5s infinite;
-  -o-animation: fuego 1.5s infinite;
-  -ms-animation: fuego 1.5s infinite;
-  animation: fuego 1.5s infinite;
-}
-.fuego:nth-child(3) {
-  -webkit-animation: fuego 1s infinite;
-  -moz-animation: fuego 1s infinite;
-  -o-animation: fuego 1s infinite;
-  -ms-animation: fuego 1s infinite;
-  animation: fuego 1s infinite;
-}
-.fuego:nth-child(4) {
-  -webkit-animation: fuego 0.5s infinite;
-  -moz-animation: fuego 0.5s infinite;
-  -o-animation: fuego 0.5s infinite;
-  -ms-animation: fuego 0.5s infinite;
-  animation: fuego 0.5s infinite;
-}
-.fuego:nth-child(5) {
-  -webkit-animation: fuego 0.2s infinite;
-  -moz-animation: fuego 0.2s infinite;
-  -o-animation: fuego 0.2s infinite;
-  -ms-animation: fuego 0.2s infinite;
-  animation: fuego 0.2s infinite;
-}
-/* ============================================== Animation Fire
-*/
-@-webkit-keyframes fuego {
-  0% {
-    background: rgba(254, 248, 97, 0.5);
-    -webkit-transform: translateY(0) scale(1);
-  }
-  50% {
-    background: rgba(255, 50, 0, 0.1);
-    -webkit-transform: translateY(-60px) scale(0);
-  }
-  100% {
-    background: rgba(254, 248, 97, 0.5);
-    -webkit-transform: translateY(0) scale(1);
-  }
-}
-@-moz-keyframes fuego {
-  0% {
-    background: rgba(254, 248, 97, 0.5);
-    -moz-transform: translateY(0) scale(1);
-  }
-  50% {
-    background: rgba(255, 50, 0, 0.1);
-    -moz-transform: translateY(-60px) scale(0);
-  }
-  100% {
-    background: rgba(254, 248, 97, 0.5);
-    -moz-transform: translateY(0) scale(1);
-  }
-}
-@-o-keyframes fuego {
-  0% {
-    background: rgba(254, 248, 97, 0.5);
-    -o-transform: translateY(0) scale(1);
-  }
-  50% {
-    background: rgba(255, 50, 0, 0.1);
-    -o-transform: translateY(-60px) scale(0);
-  }
-  100% {
-    background: rgba(254, 248, 97, 0.5);
-    -o-transform: translateY(0) scale(1);
-  }
-}
-@-ms-keyframes fuego {
-  0% {
-    background: rgba(254, 248, 97, 0.5);
-    -ms-transform: translateY(0) scale(1);
-  }
-  50% {
-    background: rgba(255, 50, 0, 0.1);
-    -ms-transform: translateY(-60px) scale(0);
-  }
-  100% {
-    background: rgba(254, 248, 97, 0.5);
-    -ms-transform: translateY(0) scale(1);
-  }
-}
-@keyframes fuego {
-  0% {
-    background: rgba(254, 248, 97, 0.5);
-    transform: translateY(0) scale(1);
-  }
-  50% {
-    background: rgba(255, 50, 0, 0.1);
-    transform: translateY(-60px) scale(0);
-  }
-  100% {
-    background: rgba(254, 248, 97, 0.5);
-    transform: translateY(0) scale(1);
-  }
-}
-/* ============================================== Frosting
-*/
-.cobertura {
-  background: #ece7e3;
-  border-radius: 150px;
-  position: absolute;
-  top: 60%;
-  left: 50%;
-  margin-left: -83.33333333px;
-  margin-top: -15px;
-  width: 166.66666667px;
-  height: 37.5px;
-  z-index: 10;
-}
-.cobertura:after,
-.cobertura:before {
-  background: #ece7e3;
-  border-radius: 300px;
-  content: "";
-  position: absolute;
-  width: 15px;
-  height: 30px;
-}
-.cobertura:after {
-  top: 20px;
-  right: 42.85714286px;
-}
-.cobertura:before {
-  top: 30px;
-  right: 27.27272727px;
-}
-/* ============================================== BIZCOCHO
-*/
-.bizcocho {
-  background: #6d3826;
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  margin-left: -75px;
-  width: 150px;
-  height: 100px;
-}
-.bizcocho:after,
-.bizcocho:before {
-  background: rgba(236, 231, 227, 0.6);
-  content: "";
-  position: absolute;
-  width: 100%;
-  height: 15px;
-}
-.bizcocho:after {
-  top: 30%;
-  left: 0;
-}
-.bizcocho:before {
-  top: 60%;
-  left: 0;
-}
-
-/* ============================================== Album
-*/
-.album-photo {
-  display: none;
-  position: absolute;
-  width: 300px; /* looks like landscape photo */
-  height: auto;
-  border: 5px solid white;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
-  border-radius: 10px;
-  transition: transform 0.3s ease;
-}
-
-.album-photo:hover {
-  transform: scale(1.05) rotate(0deg);
-  z-index: 10;
-}
-
-/* Left side */
-.album-left-1 { top: 30px; left: 50px; transform: rotate(-5deg); }
-.album-left-2 { top: 205px; left: 70px; transform: rotate(4deg); }
-
-/* Right side */
-.album-right-1 { top: 30px; right: 50px; transform: rotate(5deg); }
-.album-right-2 { top: 205px; right: 70px; transform: rotate(-4deg); }
-
-
-/* ============================================== TEXT
-*/
-h1,
-p {
-  font-family: 'Lato', sans-serif;
-  font-weight: 300;
-  font-style: italic;
-  text-align: center;
-  width: 100%;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-
-.profile-img {
-  position: absolute; /* relative to .cake */
-  bottom: 30px;  /* 10px below cake */
-  right: -170px;  /* 70px to the right of cake */
-  width: 150px;
-  height: 150px;
-  border: 5px solid white;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
-  border-radius: 10px;
-}
-
-</style>
-	<script src="//cdnjs.cloudflare.com/ajax/libs/less.js/2.1.0/less.min.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0D1B">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>A surprise for you</title>
+<meta name="description" content="Open it when you’re alone. Sound on, if you can.">
+<meta property="og:title" content="A surprise for you">
+<meta property="og:description" content="Open it when you’re alone. Sound on, if you can.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- the fonts never block the first paint: media="print" until the sheet lands (8.3); BDAY.fonts waits for it -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bungee+Hairline&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Shantell+Sans:wght,BNCE,INFM@700,30,100&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee+Hairline&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Shantell+Sans:wght,BNCE,INFM@700,30,100&family=Shrikhand&display=swap" media="print" onload="this.media='all'" onerror="this.media='all'" data-fonts>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee+Hairline&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Shantell+Sans:wght,BNCE,INFM@700,30,100&family=Shrikhand&display=swap"></noscript>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/scenes/dark.css">
+<link rel="stylesheet" href="css/scenes/record.css">
+<link rel="stylesheet" href="css/scenes/projector.css">
+<link rel="stylesheet" href="css/scenes/cake.css">
+<link rel="stylesheet" href="css/scenes/peak.css">
+<link rel="stylesheet" href="css/scenes/card.css">
+<link rel="stylesheet" href="css/scenes/curtain.css">
 </head>
-
-<body>
-	<div class="loading"></div>
-  <img src="assets/images/photo1.jpg" class="album-photo album-left-1">
-  <img src="assets/images/photo2.jpg" class="album-photo album-left-2">
-  <img src="assets/images/photo3.jpg" class="album-photo album-right-1">
-  <img src="assets/images/photo4.jpg" class="album-photo album-right-2">
-
-  <!-- Hint image -->
-  <img src="assets/images/can-zoom.png" class="can-zoom">
-
-	<audio class="song" controls loop>
-        <source src="assets/audio/hbd.mp3"></source>
-	   Your browser isn't invited for super fun audio time.
-    </audio>
-    <div class="balloons text-center" id="b1">
-    	<h2 style="color:#F2B300;">H</h2>
+<body data-scene="dark" data-phase="ready">
+<div class="room" aria-hidden="true">
+  <i class="room__base"></i>
+  <i class="room__moon"><span class="pane-set"><i></i><i></i><i></i><i></i></span></i>
+  <i class="room__warm"></i><i class="room__candle"></i><i class="room__spill"></i><i class="room__spot"></i>
+</div>
+<svg class="festoon" aria-hidden="true" focusable="false"></svg>
+<main class="stage">
+  <div class="shot shot--table" data-shot="table" hidden inert>
+    <div class="shot-table__sign"></div>
+    <div class="shot-table__table">
+      <div class="shot-table__top" aria-hidden="true"></div>
+      <div class="shot-table__cake"></div>
     </div>
-    <div class="balloons text-center" id="b2">
-    	<h2 style="color:#0719D4;">B</h2>
-    </div>
-	<div class="balloons text-center" id="b3">
-    	<h2 style="color:#D14D39;">D</h2>
-    </div>
-	<div class="balloons text-center" id="b4">
-    	<h2 style="color:#8FAD00;">B</h2>
-    </div>
-	<div class="balloons text-center" id="b5">
-    	<h2 style="color:#8377E4;">A</h2>
-    </div>
-    <div class="balloons text-center" id="b6">
-    	<h2 style="color:#99C96A;">B</h2>
-    </div>
-    <div class="balloons text-center" id="b7">
-    	<h2 style="color:#20CFB4;">Y</h2>
-    </div>
-
-    <img src="assets/images/Balloon-Border.png" width="100%" class="balloon-border">
- 
-
-	<div class="container">
-		
-		<div class="row">
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_yellow"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_red"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_blue"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_green"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_pink"></div>
-			</div>
-			<div class="col-md-2 col-xs-2 bulb-holder">
-				<div class="bulb" id="bulb_orange"></div>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col-md-12 text-center">
-				<img src="assets/images/banner.png" class="bannar">
-			</div>
-		</div>
-		<!-- <div class="row message">
-			<div class="col-md-12"><p>Khushbu</p></div>
-		</div> -->
-		<div class="row cake-cover">
-			<div class="col-md-12 texr-center">
-				<div class="cake">
-				  <div class="velas">
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				    <div class="fuego"></div>
-				  </div>
-				  <div class="cobertura"></div>
-          <img src="assets/images/person.png" class="profile-img">
-				  <div class="bizcocho"></div>
-				</div>
-			</div>
-		</div>
-		<div class="row message">
-			<div class="col-md-12">
-				<p>Today is...</p>
-				<p>as beautiful as other days</p>
-				<p>but you realize</p>
-				<p>another year has gone</p>
-				<p>in a blink of the eyes</p>
-				<p><strong>however</strong></p>
-				<p>Do you know..?</p>
-				<p>today is just special</p>
-				<p>so special to you</p>
-				<p>that's why</p>
-				<p>Let's make it...</p>
-				<p>the best celebration ever</p>
-				<p>and let me share...</p>
-				<p>a piece of happiness to you</p>
-				<p>I made all this...</p>
-				<p>as a birthday present to you</p>
-				<p>I'm glad we met on zzz</p>
-				<p>thanks for the friendship we made</p>
-				<p>thanks for everything</p>
-				<p>I wish you all the best</p>
-				<p>May your life be at ease</p>
-				<p>May all your wishes come true</p>
-				<p>Remember</p>
-				<p>your ambitions</p>
-				<p>you live as a free bird...</p>
-				<p>flying in the blue sky</p>
-				<p>Now things are different...</p>
-				<p>real story of your life</p>
-				<p>is just about to begin</p>
-				<p>indeed..</p>
-				<p>but...</p>
-				<p>don't worry</p>
-				<p>because...</p>
-				<p>God has your back</p>
-				<p>and</p>
-				<p>this year will be better</p>
-				<p>and I hope</p>
-				<p>you'll find...</p>
-				<p>happiness along the way</p>
-				<p>keep your spirit up</p>
-				<p>enjoy every single moment...</p>
-				<p>that you experience today</p>
-				<p>fill it with your most beautiful smile</p>
-				<p>and make it the best memory..</p>
-				<p>lastly...</p>
-				<p>I'd like to wish you one more time</p>
-				<p>a very happy birthday babyy ❤️</p>
-			</div>
-		</div>
-		<div class="navbar navbar-fixed-bottom">
-			<div class="row">
-				<div class="col-md-6 text-center col-md-offset-3">
-					<button class="btn btn-primary" id="turn_on">Turn On Lights</button>
-					<button class="btn btn-primary" id="play">Play the Music Buddy</button>
-					<button class="btn btn-primary" id="bannar_coming">Let's Decorate</button>
-					<button class="btn btn-primary" id="balloons_flying">Calm, i got you some baloons</button>
-					<button class="btn btn-primary" id="cake_fadein">Cake? of course!</button>
-					<button class="btn btn-primary" id="light_candle">Don't forget to Light the Candle</button>
-					<button class="btn btn-primary" id="wish_message">Happy Birthday</button>
-					<button class="btn btn-primary" id="story">A mesage for you</button>
-					<!-- <button class="btn btn-primary" id="cake_cut">Lrt's Cut the Cake</button> -->
-				</div>
-			</div>
-			<!-- <div class="col-md-2">
-			</div>
-			<div class="col-md-2">
-			</div>
-			<div class="col-md-2">
-			</div>
-			<div class="col-md-2">
-			</div>
-			<div class="col-md-2">
-			</div> -->
-		</div>
-
-
-	</div>
-  <div class="lightbox" id="lightbox">
-    <img src="" alt="zoomed photo">
   </div>
+  <section class="scene scene--dark" data-root="dark" hidden></section>
+  <section class="scene scene--record" data-root="record" hidden></section>
+  <section class="scene scene--projector" data-root="projector" hidden></section>
+  <section class="scene scene--cake" data-root="cake" hidden></section>
+  <section class="scene scene--peak" data-root="peak" hidden></section>
+  <section class="scene scene--card" data-root="card" hidden></section>
+  <section class="scene scene--curtain" data-root="curtain" hidden></section>
+</main>
+<canvas class="fx" aria-hidden="true"></canvas>
+<div class="ui-layer">
+  <div class="scene-ui scene-ui--dark" data-ui="dark" hidden><div class="dock"></div></div>
+  <div class="scene-ui scene-ui--record" data-ui="record" hidden><div class="dock"></div></div>
+  <div class="scene-ui scene-ui--projector" data-ui="projector" hidden><div class="dock"></div></div>
+  <div class="scene-ui scene-ui--cake" data-ui="cake" hidden><div class="dock"></div></div>
+  <div class="scene-ui scene-ui--peak" data-ui="peak" hidden><div class="dock"></div></div>
+  <div class="scene-ui scene-ui--card" data-ui="card" hidden><div class="dock"></div></div>
+  <div class="scene-ui scene-ui--curtain" data-ui="curtain" hidden><div class="dock"></div></div>
+</div>
+<header class="chrome is-off">
+  <p class="slate"></p>
+  <p class="chrome__hint" hidden></p>
+  <button class="music-toggle" type="button" data-action="toggle-music" data-state="paused" hidden>
+    <span class="music-toggle__disc" aria-hidden="true"></span><span class="music-toggle__label"></span>
+  </button>
+</header>
+<div class="dimmer" aria-hidden="true"></div>
+<div class="overlay" role="dialog" aria-modal="true" hidden></div>
+<div class="grain" aria-hidden="true"></div>
+<p class="sr-only" id="live" aria-live="polite"></p>
+<div class="panel-note panel-note--broken" role="alert" hidden>
+  <p>This page couldn’t start. There’s a typo in config.js. Undo your last change there and reload.</p>
+</div>
+<noscript><p class="panel-note">This surprise needs JavaScript. Please open the link in your browser.</p></noscript>
+<script src="config.js"></script>
+<script src="js/core/util.js"></script>
+<script src="js/core/cfg.js"></script>
+<script src="js/core/clock.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/core/mic.js"></script>
+<script src="js/core/fx.js"></script>
+<script src="js/core/room.js"></script>
+<script src="js/core/ui.js"></script>
+<script src="js/core/countdown.js"></script>
+<script src="js/core/analytics.js"></script>
+<script src="js/core/director.js"></script>
+<script src="js/scenes/marquee.js"></script>
+<script src="js/scenes/dark.js"></script>
+<script src="js/scenes/record.js"></script>
+<script src="js/scenes/projector.js"></script>
+<script src="js/scenes/cake.js"></script>
+<script src="js/scenes/peak.js"></script>
+<script src="js/scenes/card.js"></script>
+<script src="js/scenes/letter.js"></script>
+<script src="js/scenes/curtain.js"></script>
+<script src="js/core/boot.js"></script>
 </body>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
-<script src="js/effect.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8SQ2H9J48M"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-8SQ2H9J48M');
-</script>
 </html>

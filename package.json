@@ -1,7 +1,7 @@
 {
   "name": "birthday",
-  "version": "1.0.0",
-  "description": "Birthday greetings..",
+  "version": "3.0.0",
+  "description": "Your Name in Lights: a phone-first birthday surprise in plain HTML, CSS and JavaScript. Edit config.js, open index.html. No build step; npm is only an optional local server.",
   "main": " ",
   "scripts": {
     "server-node": "http-server -p 8081"
