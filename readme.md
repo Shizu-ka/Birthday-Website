@@ -29,6 +29,8 @@ Technology Used: HTML5 CSS3 JavaScript (no jQuery, no Bootstrap, nothing to inst
 - Improved UI.
 - Changed font.
 - Fixed Bug.
+## Old Looks
+<img width="1440" height="900" alt="preview" src="https://github.com/user-attachments/assets/264fa78c-3edb-48ca-9f4a-2816e92e3d72" />
 
 You can find the legacy codes on https://github.com/Shizu-ka/Birthday-Website/tree/legacy
 
