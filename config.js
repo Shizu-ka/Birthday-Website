@@ -128,7 +128,7 @@ Once again Happy Birthday nga 100 years ilatayum 95 Years vara unga wife koda pl
     },
 
     projector: {
-      starring: "STARRING",
+      starring: "",
       portraitAlt: "{name}",
       next: "Next photo",
       back: "Back",
