@@ -29,6 +29,9 @@ window.BDAY_CONFIG = {
   photos: [
     { src: "assets/images/photo1.jpg", caption: "" },
     { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo4.jpg", caption: "" },
+    { src: "assets/images/photo5.jpg", caption: "" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
@@ -48,55 +51,29 @@ Intha Year Mattum ilama ini vara pora elam years um nallathavey nenga asai patam
 
 Ethukum Feel Pannama irunga elamey nenga asai patamari life pogum sikirama
 
-that's why
-Let's make it...
-the best celebration ever
+Sila peru en namba life la varuvaganu thrl romba blessed ha feel pannuvom la apditha nengalum enaku nenga vantha apo still now ugalala konjam mind relax ha iruku enoda happy part sad part elamey thericha oru person ha maritinga thanks for being my part of my life
 
-and let me share...
-a piece of happiness to you
-I made all this...
-as a birthday present to you
+intha new chapter ugaluku neriya kasta kuduthalum athulam face pani nalla life kudukanum kudukum god always be with you
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
+Never be too hard on yourself you are growing , leraning , and figuring life out just like everyone else. Give yourself credit for how far you have come
 
-I wish you all the best
-May your life be at ease
-May all your wishes come true
+Ugaluku epothum yarum ilanu mattum nenaikavenam i am always be with you forever at any situtation i am stand with you good and bad times okay?
 
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
+life irukurathu nambuku onu athu namba konduporathu ithula than nga iruku soo elamey athu porapadi ponga happyo sad ho elam nanmaikey nenaichutu poganum nga
 
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
+ithu oru online friendship than but ithu romba azhagana oru memories ha maruthu enaku ugaluku epdinu thrl enoda smile ku one the reason is you nga currently thank you for that
 
-but...
-don't worry
+God kita oney onuthan kekuren namba friendhsip lifelong travel panna vaikanum avlowthan inum neriya azhagana memories ungakoda seruthu neriya tarvel pannanum its my wish papom
 
-because...
-God has your back
+Nenga bad boy kura guilt ugaluku irukula athulam vitu thaluga yarumey thappu pannama ila thapu pannurathu evlow dhorogram nenga feel pani sari pannaley podhum again apdi oru mistake pannama soo leave ur past live ur present think ur future
 
-and
-this year will be better
-and I hope
-you'll find...
-happiness along the way
+Advice podura alavukulam nan periya manusi lam ilanga just thonuratha sonen ethukum epothum kavalai padathiga evlow oru bad situation ila ena help nalum enkita nenga entha oru hestitate um ilama kekalam i am always for you!!
 
-keep your spirit up
-enjoy every single moment...
-that you experience today
+enoda life la nenga oru person mattum ila romba romba en manasuku pudicha person ha irukinga ipo epovum antha place la apdiye irupinga antha place booked for you reserved hariharan key athu yaru nenaichalum replace pannamudiyathunga en life la
 
-fill it with your most beautiful smile
-and make it the best memory..
+epothum jollya sirichutey work panuga elamey oru smile oda pannuga kadupa ha iruthalum konjam neram thaniya relax agitu aduthu paruga ethayum stress havum eduthukathiga pakkathiga okay?
 
-lastly...
-I'd like to wish you one more time
-a very happy birthday Hari ❤️
+Once again Happy Birthday nga 100 years ilatayum 95 Years vara unga wife koda plus enkoda engaloda torture lam thangurathuku nenga irukanum healthya soo athunala nalla saputu konjam strong boya ha irunga okay :)?
 `,
 
   /* ---------- 8. Analytics ----------------------------------------------- */
