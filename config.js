@@ -10,7 +10,7 @@ window.BDAY_CONFIG = {
   name: "Hariharan",
   nickname: "Hari",
   lights: "HBD HARI",
-  portrait: "assets/images/hariharan.jpeg",
+  portrait: "assets/images/Hariharan.jpeg",
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "Delulu",
