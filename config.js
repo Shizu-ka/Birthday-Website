@@ -27,11 +27,11 @@ window.BDAY_CONFIG = {
 
   /* ---------- 5. Photos ---------------------------------------------------- */
 photos: [
-  { src: "assets/images/1.jpeg", caption: "" },
-  { src: "assets/images/2.jpeg", caption: "" },
-  { src: "assets/images/3.jpeg", caption: "" },
-  { src: "assets/images/4.jpeg", caption: "" },
-  { src: "assets/images/5.jpeg", caption: "" },
+  { src: "assets/images/1.jpeg", caption: ":)" },
+  { src: "assets/images/2.jpeg", caption: ":)" },
+  { src: "assets/images/3.jpeg", caption: ":)" },
+  { src: "assets/images/4.jpeg", caption: ":)" },
+  { src: "assets/images/5.jpeg", caption: ":)" },
 ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
