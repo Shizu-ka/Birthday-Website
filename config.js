@@ -26,22 +26,26 @@ window.BDAY_CONFIG = {
   candles: 5,
 
   /* ---------- 5. Photos ---------------------------------------------------- */
-  photos: [
-    { src: "assets/images/1.jpeg", caption: "" },
-    { src: "assets/images/2.jpeg", caption: "" },
-    { src: "assets/images/3.jpeg", caption: "" },
-    { src: "assets/images/4.jpeg", caption: "" },
-    { src: "assets/images/5.jpeg", caption: "" }
-  ],
+photos: [
+  { src: "assets/images/1.jpeg", caption: "" },
+  { src: "assets/images/2.jpeg", caption: "" },
+  { src: "assets/images/3.jpeg", caption: "" },
+  { src: "assets/images/4.jpeg", caption: "" },
+  { src: "assets/images/5.jpeg", caption: "" },
+],
 
   /* ---------- 6. Music ----------------------------------------------------- */
   music: {
-    src: "assets/audio/hbd.mp3",
-    volume: 0.9,
-    nameAt: 50.36,
-    beat: 0.673,
-    songLength: 77.45
-  },
+  src: "assets/audio/1.mp3",
+  playlist: [
+    "assets/audio/1.mp3",
+    "assets/audio/2.mp3"
+  ],
+  volume: 0.9,
+  nameAt: 50.36,
+  beat: 0.673,
+  songLength: 77.45
+},
 
   /* ---------- 7. Your message --------------------------------------------- */
   message: `
