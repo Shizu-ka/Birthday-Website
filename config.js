@@ -27,11 +27,11 @@ window.BDAY_CONFIG = {
 
   /* ---------- 5. Photos ---------------------------------------------------- */
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    { src: "assets/images/photo3.jpg", caption: "" },
-    { src: "assets/images/photo4.jpg", caption: "" },
-    { src: "assets/images/photo5.jpg", caption: "" },
+    { src: "assets/images/1.jpeg", caption: "" },
+    { src: "assets/images/2.jpeg", caption: "" },
+    { src: "assets/images/3.jpeg", caption: "" },
+    { src: "assets/images/4.jpeg", caption: "" },
+    { src: "assets/images/5.jpeg", caption: "" }
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
@@ -77,7 +77,7 @@ Once again Happy Birthday nga 100 years ilatayum 95 Years vara unga wife koda pl
 `,
 
   /* ---------- 8. Analytics ----------------------------------------------- */
-  googleAnalyticsId: "G-8SQ2H9J48M",
+  googleAnalyticsId: "",
 
   /* ---------- 9. Every word on the screen ------------------------------- */
   ui: {
