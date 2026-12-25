@@ -1,201 +1,145 @@
-/* =========================================================================
-   config.js  ·  "Your Name in Lights"  ·  Birthday-Website V3
-   -------------------------------------------------------------------------
-   EVERYTHING you can change lives in this one file: her name, your photos,
-   the song, your message and every word on the screen. You never need to
-   touch any other file.
 
-   How to edit safely (no coding needed):
-   1. Change only the words between the quote marks "like this".
-      Apostrophes are fine inside them:  "I'm here"  works.
-   2. Keep the commas at the ends of lines exactly where they are.
-   3. Your message (part 7) sits between two backticks  `  ...  `
-      Type it line by line. Leave ONE empty line to start a new card.
-      Never type a backtick inside it.
-   4. Save, then open  index.html?preview  in your browser. It skips the
-      countdown and lists "rehearsal notes" if anything needs fixing.
-   5. Lines that start with // are notes for you. The page ignores them.
+/* =========================================================================
+   config.js - Birthday Website V3
+   Personalised birthday surprise for Hariharan
    ========================================================================= */
+
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
-  lights: "",            // what the sign spells at the big moment.
-                         // "" = her name. Up to 20 letters; spaces allowed.
-                         // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
+  name: "Hariharan",
+  nickname: "Hari",
+  lights: "HBD HARI",
+  portrait: "assets/images/Hariharan.jpeg",
 
   /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
-  replyLink: "",         // optional: a link she can tap at the very end to message you,
-                         // e.g. "https://wa.me/6281234567890". "" = no button
+  from: "Delulu",
+  replyLink: "",
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
-                         // Before midnight of that day the page stays locked and shows
-                         // a countdown. "" = never locked.
-                         // Testing? Open index.html?preview to skip the lock.
-  locale: "en-US",       // how dates are written: "en-US", "en-GB", "id-ID", ...
-  clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
+  birthdayDate: "2026-12-24",
+  locale: "en-IN",
+  clock: "12h",
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: null,             // optional. A number like 24 puts number candles "2" and "4"
-                         // on the cake. null = plain candles instead
-  candles: 5,            // how many plain candles when age is null (1 to 9)
+  age: 27,
+  candles: 5,
 
-  /* ---------- 5. Photos (1 to 12, any shape) ------------------------------- */
-  // Every photo is shown whole, never cropped. "caption" is optional: "" = none.
-  // Only photo1.jpg and photo2.jpg are listed: photo3.jpg to photo5.jpg in the
-  // folder are copies of them. To add a photo, put it in assets/images, copy the
-  // example line below, remove the // in front of it and change the file name.
-  // To remove a photo, delete its line.
-  photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    // { src: "assets/images/photo3.jpg", caption: "" },
-  ],
+  /* ---------- 5. Photos ---------------------------------------------------- */
+photos: [
+  { src: "assets/images/1.jpeg", caption: ":)" },
+  { src: "assets/images/2.jpeg", caption: ":)" },
+  { src: "assets/images/3.jpeg", caption: ":)" },
+  { src: "assets/images/4.jpeg", caption: ":)" },
+  { src: "assets/images/5.jpeg", caption: ":)" },
+],
 
   /* ---------- 6. Music ----------------------------------------------------- */
   music: {
-    src: "assets/audio/hbd.mp3",   // "" = no music at all
-    volume: 0.9,                   // 0 (silent) to 1 (full)
-    // At the big moment the room sings "happy birthday dear ..." and her name
-    // lights up exactly on the name. These three numbers fit hbd.mp3 only.
-    // Using another song? Leave them alone: when your song is a different
-    // length, the page notices and restarts your song from the top instead.
-    nameAt: 50.36,                 // the second where hbd.mp3 sings the name
-    beat: 0.673,                   // seconds per beat (89 beats a minute)
-    songLength: 77.45              // how long hbd.mp3 is, in seconds
-  },
+  src: "assets/audio/1.mp3",
+  playlist: [
+    "assets/audio/1.mp3",
+    "assets/audio/2.mp3"
+  ],
+  volume: 0.9,
+  nameAt: 50.36,
+  beat: 0.673,
+  songLength: 77.45
+},
 
-  /* ---------- 7. Your message ---------------------------------------------- */
-  // One line here = one line on a card. An EMPTY line starts the next card.
-  // Up to 5 lines fit on a card; a longer card is split into smaller cards for you.
-  // No empty lines at all? Then the lines are grouped into cards of about 3.
-  // Every word is shown exactly as you type it.
+  /* ---------- 7. Your message --------------------------------------------- */
   message: `
-Today is...
-as beautiful as other days
+Happy 27th birthday nga
 
-but you realize
-another year has gone
-in a blink of the eyes
+Intha Year Mattum ilama ini vara pora elam years um nallathavey nenga asai patamari amaiyum
 
-however
-Do you know..?
-today is just special
-so special to you
+Ethukum Feel Pannama irunga elamey nenga asai patamari life pogum sikirama
 
-that's why
-Let's make it...
-the best celebration ever
+Sila peru en namba life la varuvaganu thrl romba blessed ha feel pannuvom la apditha nengalum enaku nenga vantha apo still now ugalala konjam mind relax ha iruku enoda happy part sad part elamey thericha oru person ha maritinga thanks for being my part of my life
 
-and let me share...
-a piece of happiness to you
-I made all this...
-as a birthday present to you
+intha new chapter ugaluku neriya kasta kuduthalum athulam face pani nalla life kudukanum kudukum god always be with you
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
+Never be too hard on yourself you are growing , leraning , and figuring life out just like everyone else. Give yourself credit for how far you have come
 
-I wish you all the best
-May your life be at ease
-May all your wishes come true
+Ugaluku epothum yarum ilanu mattum nenaikavenam i am always be with you forever at any situtation i am stand with you good and bad times okay?
 
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
+life irukurathu nambuku onu athu namba konduporathu ithula than nga iruku soo elamey athu porapadi ponga happyo sad ho elam nanmaikey nenaichutu poganum nga
 
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
+ithu oru online friendship than but ithu romba azhagana oru memories ha maruthu enaku ugaluku epdinu thrl enoda smile ku one the reason is you nga currently thank you for that
 
-but...
-don't worry
+God kita oney onuthan kekuren namba friendhsip lifelong travel panna vaikanum avlowthan inum neriya azhagana memories ungakoda seruthu neriya tarvel pannanum its my wish papom
 
-because...
-God has your back
+Nenga bad boy kura guilt ugaluku irukula athulam vitu thaluga yarumey thappu pannama ila thapu pannurathu evlow dhorogram nenga feel pani sari pannaley podhum again apdi oru mistake pannama soo leave ur past live ur present think ur future
 
-and
-this year will be better
-and I hope
-you'll find...
-happiness along the way
+Advice podura alavukulam nan periya manusi lam ilanga just thonuratha sonen ethukum epothum kavalai padathiga evlow oru bad situation ila ena help nalum enkita nenga entha oru hestitate um ilama kekalam i am always for you!!
 
-keep your spirit up
-enjoy every single moment...
-that you experience today
+enoda life la nenga oru person mattum ila romba romba en manasuku pudicha person ha irukinga ipo epovum antha place la apdiye irupinga antha place booked for you reserved hariharan key athu yaru nenaichalum replace pannamudiyathunga en life la
 
-fill it with your most beautiful smile
-and make it the best memory..
+epothum jollya sirichutey work panuga elamey oru smile oda pannuga kadupa ha iruthalum konjam neram thaniya relax agitu aduthu paruga ethayum stress havum eduthukathiga pakkathiga okay?
 
-lastly...
-I'd like to wish you one more time
-a very happy birthday babyy ❤️
+Once again Happy Birthday nga 100 years ilatayum 95 Years vara unga wife koda plus enkoda engaloda torture lam thangurathuku nenga irukanum healthya soo athunala nalla saputu konjam strong boya ha irunga okay :)?
 `,
 
-  /* ---------- 8. Analytics (optional) -------------------------------------- */
-  googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
+  /* ---------- 8. Analytics ----------------------------------------------- */
+  googleAnalyticsId: "",
 
-  /* ---------- 9. Every word on the screen ---------------------------------- */
-  // Reword or translate anything below. Words in {curly braces} are filled in
-  // for you, so keep them as they are:
-  //   {name} {nickname} {from} {lights} {age} {time} {date} {n} {total}
-  // A line that uses {from} is simply not shown while "from" (part 2) is "".
+  /* ---------- 9. Every word on the screen ------------------------------- */
   ui: {
     meta: {
-      title: "Happy birthday, {name}"                     // the browser tab
+      title: "Happy 27th birthday, {name}"
     },
-    chrome: {                                             // the thin bar at the top
-      slate: "Scene {n} of {total}",
+
+    chrome: {
+      slate: "Page {n} of {total}",
       soundHint: "(Sound on, if you can)",
       pauseMusic: "Pause music",
       playMusic: "Play music"
     },
-    countdown: {                                          // only if birthdayDate is in the future
+
+    countdown: {
       slug: "INT. A DARK ROOM — NOT YET",
       lead: "Not yet, {nickname}.",
       line: "This room opens at midnight on your birthday.",
-      oneDay: "{n} DAY",                                  // shown before the clock: 1 DAY 03:14:09
-      manyDays: "{n} DAYS",                               // 2 DAYS 03:14:09
+      oneDay: "{n} DAY",
+      manyDays: "{n} DAYS",
       hint: "(Leave this open. It starts by itself.)",
-      timerLabel: "Time left until midnight"              // read aloud by screen readers
+      timerLabel: "Time left until midnight"
     },
-    dark: {                                               // scene 1: the dark room
-      slug: "INT. A DARK ROOM — {time}",
-      leadOfficial: "It’s officially your birthday, {name}.",   // first hour of the day
-      leadToday: "It’s your birthday, {name}.",                 // later on the birthday
-      leadDefault: "Happy birthday, {name}.",                   // any other time
+
+    dark: {
+      slug: "One Little Surprise For You",
+      leadOfficial: "Happy 27th birthday, {name}!",
+      leadToday: "Happy 27th birthday, {name}!",
+      leadDefault: "Happy 27th birthday, {name}!",
       line: "Every light in here is yours to turn on.",
       cordLabel: "Pull for the lights",
       cordAria: "Pull the cord to turn on the lights",
       cordHint: "(A tap works too.)",
-      lightsUp: "(Lights up. It’s all for you.)",
+      lightsUp: "(Lights up. It's all for you.)",
       midnight: "(You came at midnight. Of course you did.)",
       playRecord: "Put the record on"
     },
-    record: {                                             // scene 2: the record player
-      playing: "(It’s your song today.)",
+
+    record: {
+      playing: "(It's your song today.)",
       blocked: "(No sound? Tap Play music, up top.)",
-      missing: "(The record’s quiet tonight. The show goes on.)",
+      missing: "(The record's quiet tonight. The show goes on.)",
       projectorOn: "Turn on the projector"
     },
-    projector: {                                          // scene 3: the photos
-      starring: "STARRING",
+
+    projector: {
+      starring: "",
       portraitAlt: "{name}",
       next: "Next photo",
       back: "Back",
       skip: "Skip to the cake",
       counter: "Photo {n} / {total}",
       photoAlt: "Photo {n} of {total}",
-      captionHint: "(add a caption in config.js)",        // only seen with ?preview
+      captionHint: "(add a caption in config.js)",
       bringCake: "Bring out the cake"
     },
-    cake: {                                               // scene 4: candles and the wish
+
+    cake: {
       enter: "(Candles first. Then a wish.)",
       strike: "Strike a match",
       strikeHint: "(Tap it, or swipe the match along the box.)",
@@ -208,18 +152,20 @@ a very happy birthday babyy ❤️
       holdLonger: "Hold it a little longer.",
       useMic: "or blow into your mic",
       micNote: "(Nothing is recorded.)",
-      listening: "Blow now. I’m listening.",
-      micFailed: "Couldn’t hear you. Hold the label instead."
+      listening: "Blow now. I'm listening.",
+      micFailed: "Couldn't hear you. Hold the label instead."
     },
-    peak: {                                               // scene 5: your name in lights
+
+    peak: {
       title: "Happy birthday,",
-      wishMade: "(Wish made at {time}. Don’t tell anyone.)",
+      wishMade: "(Wish made at {time}. Don't tell anyone.)",
       openCard: "Open your card",
       encore: "Light your name again",
       sr: "Happy birthday, {name}. Your name is in lights.",
       srCustom: "Happy birthday, {name}. The sign says {lights}."
     },
-    card: {                                               // scene 6: the cue cards
+
+    card: {
       next: "Next card",
       back: "Back",
       counter: "{n} / {total}",
@@ -227,7 +173,8 @@ a very happy birthday babyy ❤️
       lightsOff: "Turn off the lights",
       readAll: "Read it all at once"
     },
-    letter: {                                             // the whole message on one page
+
+    letter: {
       heading: "For {nickname}",
       stamp: "({date} · {time})",
       signoff: "— {from}",
@@ -237,8 +184,9 @@ a very happy birthday babyy ❤️
       close: "Close",
       fileName: "a-letter-for-{name}"
     },
-    curtain: {                                            // scene 7: one light stays on
-      direction: "(The show’s over. One light stays on for you.)",
+
+    curtain: {
+      direction: "(The show's over. One light stays on for you.)",
       title: "Happy birthday, {name}.",
       playbill: "Opening night · {date} · {time}",
       credit: "Lights, music and words by {from}.",
@@ -247,23 +195,24 @@ a very happy birthday babyy ❤️
       reply: "Write back to {from}",
       replyNoName: "Write back"
     },
-    rehearsal: {                                          // notes for YOU, only with ?preview
+
+    rehearsal: {
       heading: "REHEARSAL NOTES",
       start: "(Tap anywhere to start the show.)",
       roll: "(Rehearsal: {scene}. Tap anywhere to roll.)",
-      photoFailed: "{file} didn’t load, so it’s skipped.",
+      photoFailed: "{file} didn't load, so it's skipped.",
       tooManyPhotos: "Only the first 12 photos are shown.",
-      portraitFailed: "{file} didn’t load. The Starring slide shows the name only.",
-      musicFailed: "{file} didn’t load. The show runs without music.",
-      songSync: "Your song isn’t {seconds} seconds long, so the big moment restarts it from the top.",
+      portraitFailed: "{file} didn't load. The Starring slide shows the name only.",
+      musicFailed: "{file} didn't load. The show runs without music.",
+      songSync: "Your song isn't {seconds} seconds long, so the big moment restarts it from the top.",
       signTrimmed: "The sign fits 20 characters, so it shows “{lights}”.",
-      signEmoji: "The sign can’t light up emoji (a heart works), so it shows “{lights}”.",
+      signEmoji: "The sign can't light up emoji (a heart works), so it shows “{lights}”.",
       signSmall: "On phones the sign comes out small. A shorter word, or two words, reads bigger.",
-      dateInvalid: "birthdayDate “{value}” isn’t a date like 2026-12-01, so there’s no countdown.",
+      dateInvalid: "birthdayDate “{value}” isn't a date like 2026-12-01, so there's no countdown.",
       cardSplit: "A card had more than 5 lines, so it was split to fit.",
       replyRefused: "replyLink should start with https://, so the Write back button is hidden.",
       missingText: "Some words are missing in config.js: {key}.",
-      unknownWord: "{key} has {word}, which the page doesn’t know, so it’s left out. Check the spelling."
+      unknownWord: "{key} has {word}, which the page doesn't know, so it's left out. Check the spelling."
     }
   }
 };
